@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-12 by Banco Central de Nicaragua — 1 rate. Updated 2026-12-12.</summary>
+<summary>Table as text: published 2026-12-13 by Banco Central de Nicaragua — 1 rate. Updated 2026-12-13.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
